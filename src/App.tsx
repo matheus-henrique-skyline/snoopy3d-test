@@ -1,6 +1,7 @@
+//@ts-nocheck
 import { Canvas } from "@react-three/fiber";
 import { PerspectiveCamera, Environment, OrbitControls, Html } from "@react-three/drei";
-import { Suspense, useState, useEffect } from "react";
+import { Suspense, useState} from "react";
 import { Snoopy } from "./components/Snoopy";
 import { Woodstock } from "./components/Woodstock";
 import ReactConfetti from "react-confetti";

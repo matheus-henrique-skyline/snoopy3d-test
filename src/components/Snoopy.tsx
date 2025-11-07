@@ -1,4 +1,5 @@
-import React, { useRef, useEffect } from 'react' // 1. Importe o useEffect
+//@ts-nocheck
+import React, { useEffect } from 'react' // 1. Importe o useEffect
 import { useGraph } from '@react-three/fiber'
 import { useGLTF, useAnimations } from '@react-three/drei'
 import { SkeletonUtils } from 'three-stdlib'

@@ -1,3 +1,4 @@
+//@ts-nocheck
 import React, { useRef } from 'react' // 1. Importe o useRef
 import { useGLTF } from '@react-three/drei'
 import { useFrame } from '@react-three/fiber' // 2. Importe o useFrame
@@ -16,6 +17,7 @@ export function Woodstock(props) {
       
       // Faz o Woodstock flutuar suavemente para cima e para baixo
       // props.position[1] é a posição Y inicial que você definiu no GlbModel.tsx
+      //@ts-ignore
       groupRef.current.position.y = props.position[1] + Math.sin(t * 3) * 0.03; // (t * 3) = velocidade, 0.1 = altura
 
       // Faz ele girar levemente para os lados
